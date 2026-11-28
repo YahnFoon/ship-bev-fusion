@@ -1,0 +1,74 @@
+{
+  "format": "state dictionaries with public configuration; training optimizer and private metadata omitted",
+  "files": [
+    {
+      "path": "weights/ours/seed20260510.pt",
+      "bytes": 226849419,
+      "sha256": "9afcc4bc4130c6ac7470e7d3c8b3202f7a3fd3252c2e33f68c49f5c3afceff1a",
+      "method": "ours",
+      "seed": 20260510,
+      "selected_epoch": 16,
+      "tensor_sha256": {
+        "mask2former": "db0c6fe51db79080c5e94633b018d0f9e7c07ce4d01f01c1abe3763517851512",
+        "fusion_model": "2c4eac6a43ec254bf5cc1252269396808ae6e64a0881e5815fc3141b9cf2eb2e"
+      },
+      "tensor_values_preserved": true
+    },
+    {
+      "path": "weights/ours/seed20260511.pt",
+      "bytes": 226849419,
+      "sha256": "3f4c57bfc48b469af6852666cd6f3df65c28638188d909be3d893ec1cb1cc62d",
+      "method": "ours",
+      "seed": 20260511,
+      "selected_epoch": 22,
+      "tensor_sha256": {
+        "mask2former": "f68f401a6215cd8cfad93d1ae0dd00f676b8cd4f7c503e84da565e086edf7414",
+        "fusion_model": "95ec4f8b47e301a8c4f5c3b56c768e24b614597c327afe7b91482875f8779e89"
+      },
+      "tensor_values_preserved": true
+    },
+    {
+      "path": "weights/ours/seed20260512.pt",
+      "bytes": 226849419,
+      "sha256": "8d93aa81ee7594707be2dffb118f836044f8396e2b4043408abda414e1fb2374",
+      "method": "ours",
+      "seed": 20260512,
+      "selected_epoch": 23,
+      "tensor_sha256": {
+        "mask2former": "112052f25bcd9b6388d463f50357fd80fb9245fdc1220870cf49e7fe2d805ece",
+        "fusion_model": "20894d52683b6b2105015bfe22c12825b551e91320a109ef832c79b8b38afe81"
+      },
+      "tensor_values_preserved": true
+    },
+    {
+      "path": "weights/stage1_initializer.pth",
+      "bytes": 176428432,
+      "sha256": "072fe396b05625d8806b78c10f00a36ab028eb7d4e3040a028683098d88227e8",
+      "method": "stage1_initializer",
+      "seed": null,
+      "selected_epoch": 11,
+      "tensor_sha256": {
+        "state_dict": "50517c7efd669d274822e1b7091f95171d3d1c53907ed80cdb3c2c9d06640b5c"
+      },
+      "tensor_values_preserved": true
+    },
+    {
+      "path": "weights/stage1_reference.pth",
+      "bytes": 176427204,
+      "sha256": "01d1d66946721c0f1ee68ef69dbb4a2bd077ed3cc94befe7fa0bbfe054b0ec13",
+      "method": "stage1_reference",
+      "seed": 4281387,
+      "selected_epoch": 6,
+      "tensor_sha256": {
+        "state_dict": "9b5909fe7288e8938ec9923ce2c31d783b042d7afae2c7a9d8fdf2c3355eac16"
+      },
+      "tensor_values_preserved": true
+    }
+  ],
+  "license": "LicenseRef-Ship-BEV-Weights-Research-1.0",
+  "license_file": "weights/LICENSE",
+  "publication_status": "public",
+  "third_party_rights": "The authors grant only rights they control. Upstream code and pretrained-parameter rights are not relicensed.",
+  "release_url": "https://github.com/YahnFoon/ship-bev-fusion/releases/tag/weights-v1.0",
+  "archive_name": "ship-bev-fusion-weights-v1.0.zip"
+}

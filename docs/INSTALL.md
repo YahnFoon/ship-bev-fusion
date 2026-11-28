@@ -28,27 +28,23 @@ MMCV_WITH_OPS=1 python -m pip install --no-build-isolation \
 python -m pip install mmdet==3.3.0
 ```
 
-The joint model imports the MVDeTr implementation under
-`MVDeTr/multiview_detector/`. The paper configuration uses its ResNet-18
-backbone, projection helper, reference map, deformable world-feature
-transformer and output head. Our local runtime includes changes to the
-reference-point setup and batched fusion. The upstream checkout alone does
-not reproduce those changes. The four model files
-(`models/trans_world_feat.py`, `models/mvdetr.py`, `models/resnet.py`, and
-`utils/projection.py`) and their imports are outside the current release.
-See the [excluded source list](../licensing/blocked_source_paths.txt) and the
-[upstream licensing request](https://github.com/hou-yz/MVDeTr/issues/10).
+The adapted MVDeTr implementation is included under
+`MVDeTr/multiview_detector/`. It provides the fusion backbone, projection,
+reference maps and deformable world-feature transformer. Source provenance
+and component terms are recorded in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 
-The fusion backbone uses `pretrained: false` in the paper configurations.
-Inference loads both Mask2Former and fusion parameters from one trained
-[Ship BEV Fusion checkpoint](../weights/README.md).
-
-For CUDA fusion with the local runtime available, build the included attention
-operator with the same toolkit and interpreter.
+For CUDA fusion, build the included attention operator with the same toolkit
+and interpreter.
 
 ```bash
 python -m pip install --no-build-isolation ./MVDeTr/multiview_detector/models/ops
 ```
+
+The fusion backbone uses `pretrained: false` in the paper configurations.
+Inference loads all model parameters from one
+[Ship BEV Fusion checkpoint](../weights/README.md).
+Extract the [indoor dataset](../data/README.md) and weights in the repository
+root, or configure their paths explicitly.
 
 Training selects the custom fusion kernel and the PyTorch implementation of
 Mask2Former attention. `inference.py --device cpu` also uses PyTorch for fusion

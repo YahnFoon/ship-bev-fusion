@@ -1,20 +1,33 @@
-# Checkpoints
+# Trained weights
 
-The checkpoints are pending a non-commercial research release. If you have a
-copy, use the paths below or pass the path to the training or inference command.
+Download [ship-bev-fusion-weights-v1.0.zip](https://github.com/YahnFoon/ship-bev-fusion/releases/download/weights-v1.0/ship-bev-fusion-weights-v1.0.zip)
+from the [weights release](https://github.com/YahnFoon/ship-bev-fusion/releases/tag/weights-v1.0).
+Extract the archive in the repository root. It preserves the paths below.
 
 | Path | Use |
 |---|---|
-| `weights/stage1_initializer.pth` | Initialization for the Stage 1 Mask2Former experiments |
-| `weights/stage1_reference.pth` | Shared camera segmentation initialization for joint BEV training |
-| `weights/ours/seed20260510.pt` | Trained joint model for seed 20260510 |
-| `weights/ours/seed20260511.pt` | Trained joint model for seed 20260511 |
-| `weights/ours/seed20260512.pt` | Trained joint model for seed 20260512 |
+| `weights/ours/seed20260510.pt` | Trained joint model for seed 20260510, selected epoch 16 |
+| `weights/ours/seed20260511.pt` | Trained joint model for seed 20260511, selected epoch 22 |
+| `weights/ours/seed20260512.pt` | Trained joint model for seed 20260512, selected epoch 23 |
+| `weights/stage1_initializer.pth` | In-domain initialization for the independent Stage 1 experiments |
+| `weights/stage1_reference.pth` | Shared Mask2Former initialization for joint BEV training, seed 4281387 |
 
-To reproduce Stage 1, start from the in-domain initializer listed above. The
-shared joint-training reference was trained with seed `4281387`.
+Each joint checkpoint contains the Mask2Former and fusion parameters,
+including the ResNet-18 backbone. Inference needs one joint checkpoint.
+The Stage 1 checkpoint files support the recorded training initialization.
 
-For inference, pass one of the trained joint checkpoints to
-`inference.py --checkpoint`. It contains the Mask2Former parameters and all
-fusion parameters, including the ResNet-18 backbone. The Stage 1 checkpoint
-paths above are for training.
+[MANIFEST.json](MANIFEST.json) records selected epochs, byte counts and
+SHA-256 hashes. Verify extracted files from the repository root.
+
+```bash
+sha256sum -c weights/SHA256SUMS
+```
+
+The files contain inference parameters and public configuration. Original
+optimizer states and private training-machine metadata were removed while
+preserving tensor values. They load with `torch.load(..., weights_only=True)`.
+
+The weights are available for non-commercial research and evaluation under
+[their license](LICENSE). Third-party pretrained parameter rights retain
+their original terms. The historical pretraining data are outside the indoor
+dataset release.

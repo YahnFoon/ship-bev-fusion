@@ -29,7 +29,7 @@ which was fine-tuned on earlier data outside this dataset release.
 
 ## Stage 2 joint BEV segmentation
 
-With the [fusion runtime](INSTALL.md#mask2former-and-joint-fusion) and the shared
+With the [environment](INSTALL.md#mask2former-and-joint-fusion) and the shared
 `weights/stage1_reference.pth` available, build the RGB cache and train.
 
 ```bash

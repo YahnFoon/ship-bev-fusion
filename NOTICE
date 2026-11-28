@@ -2,15 +2,27 @@ Ship BEV Fusion
 Copyright (c) 2026 Ship BEV Fusion contributors
 
 MVDeTr
+Copyright (c) 2021 MVDeTr contributors
 Yunzhong Hou and Liang Zheng
-https://github.com/hou-yz/MVDeTr/tree/66cae15382066ef009780fd1891543f5d5bdc75d
-The Ship BEV Fusion architecture builds on the MVDeTr fusion implementation.
+https://github.com/hou-yz/MVDeTr
+MIT license retained in MVDeTr/LICENSE.
+The project uses adapted reference maps, projection, fusion and ResNet code.
+THIRD_PARTY_NOTICES.md records component terms and changes.
 
 Deformable DETR
 Copyright (c) 2020 SenseTime. All Rights Reserved.
 https://github.com/fundamentalvision/Deformable-DETR
 Licensed under the Apache License, Version 2.0. Original source notices are
 retained. The modified attention files identify their changes.
+
+DETR
+Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved.
+https://github.com/facebookresearch/detr
+Apache-2.0 terms and PyTorch notices retained in LICENSES/.
+
+Torchvision
+Copyright (c) Soumith Chintala 2016. All rights reserved.
+BSD-3-Clause terms retained in LICENSES/.
 
 MMDetection
 https://github.com/open-mmlab/mmdetection

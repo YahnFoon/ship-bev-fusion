@@ -5,11 +5,24 @@ cameras. Mask2Former estimates a ship mask for each view. The fusion model
 weights the RGB inputs with these masks, projects their features onto the water
 plane, and predicts the BEV mask with deformable attention.
 
-Use the [installation instructions](docs/INSTALL.md) to prepare the dataset
-or evaluate saved predictions. Joint training and inference also require the
-adapted MVDeTr source files and Ship BEV Fusion checkpoints. The source files
-are awaiting redistribution permission, and the checkpoints are pending a
-separate release.
+The repository includes the adapted MVDeTr modules, training configurations,
+inference code, and safety-oriented metric scripts. Download the
+[trained weights](https://github.com/YahnFoon/ship-bev-fusion/releases/tag/weights-v1.0)
+and [indoor dataset](https://github.com/YahnFoon/ship-bev-fusion/releases/tag/dataset-v1.0)
+to run the experiments. See the [installation instructions](docs/INSTALL.md).
+
+| Material | Public access |
+|---|---|
+| Main method, adapted fusion modules and three-seed configs | This repository |
+| Indoor videos, masks and calibration | [Dataset v1.0](https://github.com/YahnFoon/ship-bev-fusion/releases/tag/dataset-v1.0) |
+| Condition IDs and retained frames for each subset | [Fixed splits](data/indoor/splits) |
+| Three trained joint models and two Stage 1 initialization checkpoints | [Weights v1.0](https://github.com/YahnFoon/ship-bev-fusion/releases/tag/weights-v1.0) |
+| ETD, ship–pier clearance, radial/tangential and heading errors | [Metric scripts and commands](docs/EVALUATION.md#safety-oriented-metrics) |
+
+The weights use a non-commercial research/evaluation license. Code and dataset
+licenses are listed in [Licensing](LICENSING.md).
+See [released materials and verification scope](docs/AVAILABILITY.md) for the
+complete availability statement.
 
 ## Data
 

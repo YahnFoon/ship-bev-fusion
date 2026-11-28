@@ -1,0 +1,43 @@
+Ship BEV Fusion Model Weights Research License 1.0
+SPDX-License-Identifier: LicenseRef-Ship-BEV-Weights-Research-1.0
+
+Copyright (c) 2026 Ship BEV Fusion contributors
+
+1. Scope
+This license applies only to the trained model files explicitly listed in
+weights/MANIFEST.json, to the extent the project contributors own the rights
+being licensed. It does not license software source code, datasets, upstream
+model parameters owned by others, patents, trademarks, or other third-party
+rights. Third-party terms and attribution notices remain applicable.
+
+2. Permission
+You may download, copy, run, evaluate, and modify the covered model weights
+solely for non-commercial research and evaluation. You may redistribute
+unmodified weights, or weights modified for those purposes, only with this
+license, the corresponding third-party notices, and attribution to this
+project. Modified weights must be identified as modified.
+
+3. Restrictions
+Commercial use, commercial deployment, sale, paid services, and incorporation
+into commercial products are not permitted under this license. Rights for
+any other purpose require separate permission from all relevant rights
+holders. This is a research-only model license, not an open-source software
+license. It does not remove the NVIDIA research/evaluation restriction for
+LSS-related materials, or resolve missing permissions in other dependencies.
+
+4. Attribution
+Retain the copyright and license notices and identify the project as
+"Ship BEV Fusion" with https://github.com/YahnFoon/ship-bev-fusion.
+Retain the model manifest and applicable third-party notices, and identify
+modifications when redistributing modified weights.
+
+5. Warranty and liability
+THE WEIGHTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE CONTRIBUTORS ARE NOT
+LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM THE WEIGHTS OR
+THEIR USE.
+
+6. Termination
+Permission terminates if you violate these terms. Rights not expressly
+granted are reserved by their respective holders.
